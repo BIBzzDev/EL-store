@@ -1,4 +1,4 @@
-# Online Store
+# EL Store
 
 **Aplikasi E-Commerce Berbasis PHP dan MySQL untuk Pengelolaan Produk, Pelanggan, Keranjang Belanja, dan Pesanan.**
 
