@@ -296,12 +296,6 @@ Kontribusi berupa saran, laporan bug, dan pengembangan fitur sangat terbuka.
 4. Uji fitur yang dikembangkan.
 5. Kirim Pull Request.
 
-## Lisensi
-
-Silakan periksa file lisensi repository sebelum menggunakan, memodifikasi, atau mendistribusikan proyek ini.
-
----
-
 <div align="center">
 
 **ONLINE STORE**
