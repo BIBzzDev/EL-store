@@ -8,7 +8,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Status](https://img.shields.io/badge/Status-Development-orange?style=flat-square)](#status-proyek)
 
-Online Store adalah aplikasi toko online yang dikembangkan menggunakan PHP dan MySQL. Aplikasi ini menyediakan sistem untuk menampilkan produk, mengelola keranjang belanja, memproses checkout, serta mengelola aktivitas toko melalui dashboard administrator.
+EL Store adalah aplikasi toko online yang dikembangkan menggunakan PHP dan MySQL. Aplikasi ini menyediakan sistem untuk menampilkan produk, mengelola keranjang belanja, memproses checkout, serta mengelola aktivitas toko melalui dashboard administrator.
 
 Proyek ini dirancang dengan pemisahan area pelanggan dan administrator agar pengelolaan toko dapat dilakukan melalui antarmuka yang berbeda.
 
@@ -61,7 +61,7 @@ Proyek ini dirancang dengan pemisahan area pelanggan dan administrator agar peng
 ## Struktur Proyek
 
 ```text
-Online-Store/
+EL-Store/
 │
 ├── admin_area/                 # Dashboard administrator
 │   ├── includes/               # Komponen admin
@@ -136,13 +136,13 @@ Disarankan menggunakan XAMPP untuk mempermudah konfigurasi PHP dan MySQL.
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/BIBzzDev/Online-Store.git
+git clone https://github.com/BIBzzDev/EL-store.git
 ```
 
 Masuk ke direktori proyek:
 
 ```bash
-cd Online-Store
+cd EL-store
 ```
 
 ### 2. Pindahkan ke Web Server
@@ -150,7 +150,7 @@ cd Online-Store
 Jika menggunakan XAMPP, letakkan folder proyek di:
 
 ```text
-C:/xampp/htdocs/Online-Store
+C:/xampp/htdocs/EL-store
 ```
 
 ### 3. Jalankan Apache dan MySQL
@@ -219,7 +219,7 @@ http://localhost/Online-Store
 Untuk mengakses area administrator:
 
 ```text
-http://localhost/Online-Store/admin_area/
+http://localhost/EL-store/admin_area/
 ```
 
 Gunakan akun yang tersedia di database untuk melakukan autentikasi.
@@ -268,7 +268,7 @@ Nama entitas di atas mengikuti tabel yang terlihat pada implementasi aplikasi. U
 
 **Dalam Pengembangan**
 
-Online Store merupakan proyek pengembangan aplikasi e-commerce berbasis PHP dan MySQL.
+EL Store merupakan proyek pengembangan aplikasi e-commerce berbasis PHP dan MySQL.
 
 Fokus utama proyek ini adalah membangun sistem toko online dengan pengelolaan produk, pelanggan, pesanan, dan administrasi dalam satu aplikasi.
 
@@ -298,7 +298,7 @@ Kontribusi berupa saran, laporan bug, dan pengembangan fitur sangat terbuka.
 
 <div align="center">
 
-**ONLINE STORE**
+**EL STORE**
 
 *Building a simple and functional e-commerce experience.*
 
