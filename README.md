@@ -213,7 +213,7 @@ Sesuaikan nama database dengan database yang sudah dibuat. Gunakan konfigurasi y
 Buka browser dan akses:
 
 ```text
-http://localhost/Online-Store
+http://localhost/EL-store
 ```
 
 Untuk mengakses area administrator:
